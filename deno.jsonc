@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "lib": ["deno.unstable", "deno.ns", "esnext", "dom", "dom.iterable"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact"
+  },
+  "nodeModulesDir": "auto",
+  "unstable": ["cron", "kv"],
+  "tasks": {
+    "dev": "deno run --watch main.ts"
+  },
+  "imports": {
+    "@orpc/client": "npm:@orpc/client@^1.13.2",
+    "@orpc/server": "npm:@orpc/server@^1.13.2",
+    "@preact/signals": "npm:@preact/signals@^2.5.1",
+    "@std/http": "jsr:@std/http@^1.0.23",
+    "preact": "npm:preact@^10.28.1",
+    "valibot": "npm:valibot@^1.2.0",
+    "wouter-preact": "npm:wouter-preact@^3.9.0"
+  }
+}
